@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Meysam Rezazadeh, Full-Stack Software Engineer</title>
+<style>
+  @page { size: Letter; margin: 0.6in 0.7in; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: Arial, Helvetica, sans-serif; font-size: 10.5pt; line-height: 1.5; color: #000; background: #fff; }
+  a { color: #1155cc; text-decoration: underline; }
+  header { text-align: center; margin-bottom: 14pt; }
+  h1 { font-size: 14pt; font-weight: bold; line-height: 1.4; }
+  header p { font-size: 12pt; line-height: 1.45; }
+  .lead { margin: -4pt 0 4pt; text-align: center; }
+  h2 { font-size: 10.5pt; font-weight: bold; margin: 12pt 0 0; }
+  .row { display: flex; justify-content: space-between; gap: 16pt; font-style: italic; margin-top: 4pt; }
+  .row span:last-child { white-space: nowrap; }
+  ul { margin: 0 0 0 30pt; }
+  li { padding-left: 4pt; }
+  .edu li span:last-child { float: right; }
+  .row { break-after: avoid; }
+  li { break-inside: avoid; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Meysam Rezazadeh</h1>
+  <p><a href="mailto:mey.rezazadeh@gmail.com">mey.rezazadeh@gmail.com</a> | <a href="https://linkedin.com/in/meysamrezazadeh">www.linkedin.com/in/meysamrezazadeh</a> | <a href="https://github.com/MeysamRezazadeh">GitHub</a> | <a href="https://t.me/meysamrezazadeh">Telegram</a></p>
+  <p>Yerevan, Armenia | Open to relocation</p>
+  <p>English</p>
+</header>
+
+<p class="lead">I work the AI-era way: I know how software is designed, built and run, from architecture to production, so I pick up any new language, framework or tool fast and ship with it.</p>
+
+<h2>Education &amp; Certificates</h2>
+<ul class="edu">
+  <li><span>B.Sc. in Computer Engineering from Technical and Vocational University</span><span>2026</span></li>
+</ul>
+
+<h2>Work History</h2>
+
+<div class="job">
+  <div class="row"><span>Founder and Software Engineer at Eshterakyar</span><span>May 2025 to Current</span></div>
+  <ul>
+    <li>Founded and built a SaaS product from scratch that lets customers write one post and send it to all of their channels and groups at once, growing it to over 1,900 users and 125 paying customers in its first six months without any advertising.</li>
+    <li>Built one Flutter codebase for web, Android, iOS, Windows and macOS on a Laravel REST API with PostgreSQL, so every customer used the same product on any device.</li>
+    <li>Used Redis and Laravel Horizon queues to schedule posts and run auto-send routes in the background, so sending never slowed down the app.</li>
+    <li>Wrote messenger gateway microservices in Go and Python to connect 9 messaging platforms, including Telegram, WhatsApp and Instagram, to the core API and report the delivery status of every message.</li>
+    <li>Built a news monitoring service with Python, Scrapy and FastAPI that collected new stories automatically for customers to forward.</li>
+    <li>Deployed every service with Docker and GitHub Actions CI/CD on Linux servers and set up monitoring and alerts on each platform to catch failures before customers did.</li>
+  </ul>
+</div>
+
+<div class="job">
+  <div class="row"><span>Laravel Developer at Hiam, Remote</span><span>October 2023 to December 2023</span></div>
+  <ul>
+    <li>Built REST API endpoints in an existing PHP and Laravel codebase, following the product team's architecture to extend the application without breaking existing features.</li>
+    <li>Documented REST API endpoints with Swagger/OpenAPI annotations and took part in code review for every change, which kept the API consistent and easy for other developers to use.</li>
+    <li>Applied the Repository Pattern and documented API contracts in a later Laravel rebuild I led, carrying forward the architecture and documentation practices from this project.</li>
+  </ul>
+</div>
+
+<div class="job">
+  <div class="row"><span>Full-Stack Software Engineer at Hosh Afzar Tose'e Elm</span><span>August 2023 to September 2026</span></div>
+  <ul>
+    <li>Built and ran Giyahban, an AI plant care app, owning its Flutter mobile and web apps, Laravel REST API, system design, servers and monitoring.</li>
+    <li>Developed the Laravel REST API on MariaDB and Redis with real-time WebSocket chat through Laravel Reverb, so users could talk to botanists live inside the app.</li>
+    <li>Integrated the AI team's image recognition model by wrapping it in a Python Flask service and added a streamed OpenAI assistant, so users could identify and diagnose plants from a photo.</li>
+    <li>Reworked many of the UI/UX team's designs while building them in Flutter, which made the main flows easier to understand on the first try.</li>
+    <li>Deployed the apps and services with Docker and GitHub Actions CI/CD on Linux servers and set up monitoring and alerts to catch problems early.</li>
+    <li>Built a reservation team app for a hotel client with a Laravel and Filament dashboard and a Flutter app using native Kotlin WorkManager jobs, so calls and messages on company phones were logged reliably and follow-ups went out automatically.</li>
+    <li>Stayed on call after moving on to fix production issues in Giyahban and the hotel app whenever they came up.</li>
+  </ul>
+</div>
+
+<div class="job">
+  <div class="row"><span>Freelance Software Developer</span><span>March 2022 to Current</span></div>
+  <ul>
+    <li>Built websites and mobile apps for clients from the database and API to the release, including a news site, a newsroom app and a university student app.</li>
+    <li>Built Simaye Zarand, a news site with a Laravel and Filament admin panel, a REST API, PostgreSQL and a Flutter newsroom app, serving fonts and scripts locally so it kept working when CDNs were blocked.</li>
+    <li>Built an Android app in Flutter for a university's master's students with its own PHP REST API.</li>
+  </ul>
+</div>
+
+<div class="job">
+  <div class="row"><span>Software Developer (Contract) at SedayeZarand News Agency</span><span>September 2017 to Current</span></div>
+  <ul>
+    <li>Built and maintained the agency's Android app, website and publishing automation, and stayed on call to fix anything that broke.</li>
+    <li>Built the agency's first Android news app in 2017 and a newsroom app in 2021, so editors could publish stories from anywhere.</li>
+    <li>Built a system that forwarded every new story to Telegram, WhatsApp and Instagram automatically, which replaced manual posting and later grew into Eshterakyar.</li>
+    <li>Ran the technical side of the WordPress website and the Python publishing bot so stories went out without delays.</li>
+  </ul>
+</div>
+
+<h2>Projects</h2>
+
+<div class="job">
+  <div class="row"><span>Live Class Board, Graduation Project</span><span></span></div>
+  <ul>
+    <li>Built a Laravel, Livewire and Filament web app with a Flutter companion app where professors started and ended each class by scanning a QR card.</li>
+    <li>Showed every class of the day live on a hall screen with room changes, cancellations and announcements, and the university kept using it daily.</li>
+  </ul>
+</div>
+
+<div class="job">
+  <div class="row"><span>Byroad, Open Source</span><span></span></div>
+  <ul>
+    <li>Built a Chrome extension in JavaScript (Manifest V3) that routed only the sites a user chose through their proxy, so everything else kept a normal connection.</li>
+  </ul>
+</div>
+
+</body>
+</html>
